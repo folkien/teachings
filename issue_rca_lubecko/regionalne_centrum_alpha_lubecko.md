@@ -131,6 +131,45 @@ Latem 2025 roku w Alpha Collective w Londynie uczestniczyły również przedstaw
 - 05.12.2025–07.12.2025: udział w spotkaniu Regionalnych Centrów Alpha w Olszy.
 - W repozytorium zachowało się również świadectwo ze zjazdu RCA w Łodzi. Nie podano daty tego spotkania. (Źródło: [[20251207_slowo_poznania]], [[swiadectwa]])
 
+### Spotkanie Regionalnych Centrów Alpha — Porszewice 2026
+
+Doroczne spotkanie Regionalnych Centrów Alpha odbędzie się **5–6 grudnia 2026 roku** w Uroczysku Porszewice. Organizatorzy będą na miejscu już w piątek wieczorem; uczestnicy, którym odpowiada wcześniejszy przyjazd, mogą dołączyć w piątek.
+
+Spotkanie ma stworzyć szeroką platformę do analiz, dyskusji i wymiany doświadczeń. Dużo uwagi zostanie poświęcone standardom Alpha oraz znaczeniu Regionalnych Centrów Alpha dla ich ugruntowywania. Ekipa ISKRA Alpha Summer Camp poprowadzi modlitwę i przedstawi potencjał najnowszej wersji Alpha Youth.
+
+Do udziału zaproszone są zespoły RCA. W miarę możliwości można również zaprosić lidera wspólnoty, proboszcza lub duszpasterza oraz osoby odpowiedzialne za Alpha Youth albo przygotowywane do organizacji i promocji Alpha Youth w swoim środowisku.
+
+Zapisy: [konferencja.alphapolska.org — Spotkanie Regionalnych Centrów Alpha 2026](https://konferencja.alphapolska.org/produkt/spotkanie-regionalnych-centrow-alpha-2026/)
+
+Kontakt organizacyjny: Maciej Tabor, tel. `789 333 961`. Dane potrzebne do wystawienia faktury należy przesłać bezpośrednio do Macieja.
+
+#### Program — sobota, 5 grudnia
+
+- **9.00–9.30** — kawa na dobry początek;
+- **9.30–10.00** — przywitanie i wspólna modlitwa;
+- **10.00–13.00, blok I:**
+  - „Gdzie jesteśmy jako RCA?” — warsztaty w podgrupach;
+  - wizja i strategia rozwoju Regionalnych Centrów Alpha;
+- **13.00–14.00** — obiad;
+- **14.00–18.00, blok II:**
+  - „Żeby Alpha była Alphą” — warsztaty o najlepszych praktykach Alpha i Alpha Youth;
+  - jakościowa i spójna komunikacja;
+  - pytania i wnioski z warsztatów;
+- **18.00** — kolacja;
+- **19.00–20.30** — wspólna modlitwa prowadzona przez zespół ISKRA Alpha Summer Camp oraz wieczorne rozmowy.
+
+#### Program — niedziela, 6 grudnia
+
+- **8.00–8.30** — śniadanie;
+- **8.30–9.30, blok III** — rozwój Alpha Youth i ISKRA Alpha Summer Camp;
+- **10.00–11.00** — Msza Święta;
+- **11.00–13.00, blok IV:**
+  - wspólna misja: wizja i cele Alpha w Polsce — warsztaty w podgrupach;
+  - modlitwa;
+- **13.00** — obiad i zakończenie spotkania.
+
+Źródła: wiadomość Macieja Tabora z 25.11.2026 oraz program godzinowy spotkania przekazany w załączniku `Program-godzinowy-Porszewice-2026.pdf`.
+
 ## Stan na 2026 rok
 
 Sławomir Paszko pozostaje koordynatorem Regionalnego Centrum Alpha. W 2026 roku sam nie poprowadził żadnej edycji Alpha, ponieważ razem z rodziną skupił się na budowie domu. Jest to przedstawione jako świadome rozeznanie czasu, a nie zakończenie posługi: zamierza do niej wrócić, a odpowiedzialność za prowadzenie kolejnych działań może przejmować ktoś inny. (Źródło: [[20260928_jak_sluzyc_przez_cale_zycie]])

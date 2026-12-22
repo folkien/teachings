@@ -74,3 +74,9 @@ W dalszej części rozmowy pojawiły się również wnioski dotyczące życia ws
 - **Sprawdzić inne wydarzenia odbywające się równolegle.** Wcześniejsze ustalenie sal i pięter zapobiega konfliktom oraz pozwala osobom zaangażowanym w dwa wydarzenia dołączyć później.
 - **Wysłać ekipie dokładny adres i link do mapy.** Jest to szczególnie ważne dla osób przyjeżdżających późnym wieczorem lub spoza miejscowości.
 - **Upraszczać inscenizacje.** Rekwizyt i czytelny ruch często wystarczą; nie każda rola wymaga kostiumu. Przy podziale ról warto uwzględniać, że koordynator równolegle prowadzi wiele punktów programu.
+
+## Aktualizacja 2026-12-21 (z transkryptu)
+
+Przy opracowaniu ankiet KAMCh Sławek odczytał formularze na głos do narzędzia AI w trybie głosowym, po czym wkleił uzyskany tekst z poprawioną pisownią. Według jego relacji odczytanie ankiet zajęło około pół godziny lub mniej.
+
+(Źródło: [[kamilaskorupa_261221_1559]])

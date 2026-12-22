@@ -231,3 +231,13 @@ Jeżeli parafia posiada wspólnotę charyzmatyczną z pewnym doświadczeniem, et
 - [[RCA_Lubecko_upowaznienie_RODO.pdf|Upoważnienie RODO koordynatora RCA Lubecko]] — zakres dostępu do danych i obowiązki związane z ich ochroną.
 
 *Źródło podstawowe danych za 2025 rok: zamknięcie `issue_rca`, 27.06.2026. Zakres formalny posługi i obowiązki RODO pochodzą z podpisanych dokumentów przechowywanych w `wiedza/`. Pozostałe informacje pochodzą ze wskazanych materiałów w repozytorium.*
+
+## Aktualizacja 2026-12-21 (z transkryptu)
+
+- **Spotkanie RCA** — Sławek zaproponował 10 stycznia 2027 r. w kawiarence w Lubecku i zapowiedział wiadomość na grupie. Termin do potwierdzenia. Na spotkaniu zamierza podsumować 2026 r. oraz omówić kolejne edycje, kameralne forum diecezjalne i wspólne szkolenie ekip w lutym.
+- **Ankiety po ostatniej edycji** — Marcin zabrał ankiety i zadeklarował opracowanie. Kamila chciała, żeby zrobił to jeszcze w tygodniu rozmowy. Wnioski organizacyjne z edycji są w [[alpha_organizacja_edycji]].
+- **Komunikacja i koordynatorzy** — w omawianych notatkach przy poprawie komunikacji zapisano Kamilę i Karolinę, a przy przygotowaniu dwóch nowych koordynatorów Sławka i Marcina. Kandydatów jeszcze nie wskazano.
+- **Alpha w zakładzie karnym** — Ewa miała po Nowym Roku rozmawiać z księdzem. Zgoda i termin pozostają otwarte. Przy rozeznaniu nowych miejsc w regionie zapisano Marcina i Janka.
+- **Pomysły do rozmowy** — dzień otwarty Alpha, stoiska na odpuście i festynie powiatowym, roll-upy dla Alpha i RCA oraz pokaz „The Chosen” w kawiarence jako okazja do opowiedzenia o Alpha.
+
+(Źródło: [[summary_kamilaskorupa_261221_1559]], [[kamilaskorupa_261221_1559]])
